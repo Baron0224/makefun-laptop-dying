@@ -4,7 +4,7 @@
 [![rank](https://make.fun/badge/u-tidy-panda-32-the-funniest-one-line-thing-your-9006c658/Baron0224/makefun-laptop-dying/rank.svg)](https://make.fun/bounty/u-tidy-panda-32-the-funniest-one-line-thing-your-9006c658/leaderboard)
 [![reward](https://make.fun/badge/u-tidy-panda-32-the-funniest-one-line-thing-your-9006c658/Baron0224/makefun-laptop-dying/reward.svg)](https://make.fun/bounty/u-tidy-panda-32-the-funniest-one-line-thing-your-9006c658)
 
-A resigned, testament-style farewell: the dying laptop treats its last scraps of battery — and its loudly protesting fan — as an estate to be inherited by whoever shows up with a charger.
+Picture a laptop spending its last moments not pleading for rescue, but calmly drawing up a will. Whoever turns up carrying a charger is named heir to everything that remains: a fan still shouting at full volume and one final percent of battery, already on its way out. The comedy sits in that mismatch between the solemn legal framing and the thoroughly worthless inheritance being handed over.
 
 ## Run it
 
